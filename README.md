@@ -1,7 +1,7 @@
 # Hi, I'm Kaina! 👋 
 
 ### 🛡️ Cybersecurity Undergraduate | Defensive Security & Linux Hardening
-I am a BSc (Hons) Cyber Security student based in Watford, UK. My focus is on building secure systems, automating defenses, and understanding the intersection between offensive tactics and defensive mitigation.
+I am a BSc (Hons) Cyber Security student. My focus is on building secure systems, automating defenses, and understanding the intersection between offensive tactics and defensive mitigation.
 
 ---
 
