@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Kaina! 👋 
 
-<!--
-**KainaCardoso/KainaCardoso** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛡️ Cybersecurity Undergraduate | Defensive Security & Linux Hardening
+I am a BSc (Hons) Cyber Security student based in Watford, UK. My focus is on building secure systems, automating defenses, and understanding the intersection between offensive tactics and defensive mitigation.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Stack & Tools
+- **Operating Systems:** Linux (Ubuntu/Debian/CentOS), Windows Server
+- **Security Tools:** UFW/IPTables, Fail2Ban, SSH Hardening, Nmap, Wireshark
+- **Scripting:** Python, Bash
+- **Platforms:** TryHackMe, Hack The Box (Active Learner)
+
+---
+
+### 📂 Featured Projects
+
+#### 🐧 [Linux Hardening Lab](https://github.com/KainaCardoso/linux-hardening-lab)
+A comprehensive project focused on securing Ubuntu Server environments.
+- **Impact:** Implemented RSA key-based SSH authentication and automated security updates.
+- **Network Defense:** Configured firewall rules and brute-force protection to minimize attack surfaces.
+
+#### 🐍 [Python-Menu-Program](https://github.com/KainaCardoso/Python-Menu-Program)
+- A functional scripting project demonstrating clean code structure and user input handling in Python.
+
+---
+
+### 📊 Professional Links
+- 💼 [LinkedIn Profile](https://www.linkedin.com/in/kaina-cardoso/)
+- 📧 Kainaalves@proton.me
+
+---
+*“Security is not a product, but a process.” — Bruce Schneier*
