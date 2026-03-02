@@ -28,8 +28,8 @@ A comprehensive project focused on securing Ubuntu Server environments.
 ---
 
 ### 📊 Professional Links
-- 💼 [LinkedIn Profile](https://www.linkedin.com/in/kaina-cardoso/)
-- 📧 Kainaalves@proton.me
+- 💼 [LinkedIn Profile](linkedin.com/in/kaina-cardoso)
+- 📧 [kainaalves@proton.me](mailto:kainaalves@proton.me)
 
 ---
 *“Security is not a product, but a process.” — Bruce Schneier*
