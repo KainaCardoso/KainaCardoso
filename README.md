@@ -6,10 +6,12 @@ I am a BSc (Hons) Cyber Security student based in Watford, UK. My focus is on bu
 ---
 
 ### 🛠️ Technical Stack & Tools
-- **Operating Systems:** Linux (Ubuntu/Debian/CentOS), Windows Server
-- **Security Tools:** UFW/IPTables, Fail2Ban, SSH Hardening, Nmap, Wireshark
-- **Scripting:** Python, Bash
-- **Platforms:** TryHackMe, Hack The Box (Active Learner)
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![TryHackMe](https://img.shields.io/badge/TryHackMe-212c42?style=for-the-badge&logo=tryhackme&logoColor=white)
 
 ---
 
